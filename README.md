@@ -38,7 +38,7 @@ This repository is mainly intended for APK distribution and showcase purposes.
 
 ## Screenshots
 
-Coming soon.
+
 
 ## Contact
 
